@@ -1138,7 +1138,7 @@ tests:
       BASE_DOMAIN: qe.devcluster.openshift.com
       HYPERSHIFT_FEATURE_SET: TechPreviewNoUpgrade
     test:
-    - chain: openshift-e2e-test-hypershift-qe-mgmt
+    - ref: wait
     workflow: cucushift-installer-rehearse-aws-ipi-ovn-hypershift-private
 - as: aws-ipi-ovn-hypershift-shared-vpc-guest-f7
   cron: 17 15 6,13,20,27 * *
